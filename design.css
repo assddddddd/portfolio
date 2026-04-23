@@ -1,0 +1,267 @@
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+
+    .right-part {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .left-part img {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #00000041;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    z-index: 1000;
+    /* navigation design */
+}
+
+.left-part img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.right-part {
+    display: flex;
+    gap: 20px;
+    padding-right: 75px;
+    font-family: 'Inter', sans-serif;
+}
+
+.right-part a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #aaa;
+    transition: 0.3s;
+}
+
+.right-part a:hover {
+    color: white;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    /* extra design for left part */
+}
+
+nav a:hover {
+    text-decoration: underline;
+    /* hover design for left part */
+}
+
+/* design of each section */
+#home {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f0f0f, #3b3b3b);
+    padding: 20px;
+    color: white;
+}
+
+#about {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(120deg, #3b3b3b, #0f0f0f);
+    padding: 40px;
+}
+
+#project {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f0f0f, #3b3b3b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+#contact {
+    min-height: 60vh;
+    background: linear-gradient(120deg, #3b3b3b, #0f0f0f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    color: #aaa;
+}
+
+/* ends here */
+
+/* msg1 design */
+
+#q {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+#w {
+    font-size: 1.5rem;
+    color: #ccc;
+    margin-bottom: 10px;
+}
+
+#e {
+    font-size: 1.1rem;
+    color: #888;
+}
+
+/* ends here */
+
+/* msg2 design */
+#a {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+#s {
+    font-size: 1.2rem;
+    color: #ccc;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+#d {
+    font-size: 1rem;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+#f {
+    font-size: 0.9rem;
+    color: #888;
+    font-style: italic;
+}
+
+/* ends here */
+
+/* project design */
+
+.images {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    max-width: 800px;
+    width: 100%;
+}
+
+.card {
+    background: linear-gradient(120deg, #3b3b3b, #0f0f0f);
+    padding: 75px;
+    border-radius: 10px;
+    text-align: center;
+    overflow: hidden;
+    margin-bottom: 20px;
+    transition: 0.3s ease;
+}
+
+.card img {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 12px auto;
+    display: block;
+    transition: 0.3s ease;
+}
+
+.card p {
+    color: #ccc;
+    font-size: 0.85rem;
+    margin-top: 8px;
+}
+
+.card img:hover {
+    transform: scale(1.5);
+}
+
+/* ends here */
+
+/* contact design */
+
+#contact div {
+    text-align: center;
+    line-height: 2;
+    font-size: 1.05rem;
+}
+
+#contact p {
+    color: #777;
+    margin: 5px 0;
+}
+
+.contact-card {
+    background: linear-gradient(135deg, #0f0f0f, #3b3b3b);
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    max-width: 500px;
+    width: 100%;
+}
+
+.contact-card a {
+    display: block;
+    /* IMPORTANT: forces each link to go below */
+    margin-top: 10px;
+}
+
+#contact a {
+    color: #888;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#contact a:hover {
+    color: #fff;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.2);
+}
+
+/* ends here */
+
+/* button design */
+
+#btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background: #222;
+    color: #aaa;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+#btn:hover {
+    background: #333;
+    color: #fff;
+}
+
+/* ends here */
